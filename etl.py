@@ -5,7 +5,7 @@ import time
 import re
 
 # ================= CONFIG =================
-OMDB_API_KEY = "9679f5f2"   # <-- yahan apni API key paste karo
+OMDB_API_KEY = "9679f5f2"   
 DB_NAME = "movies.db"
 
 # ================= DATABASE =================
